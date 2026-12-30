@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fly a taxi across three star systems, meet the locals, and get them where they need to go. Play Meter Running on Windows.">
+  <meta name="theme-color" content="#12131a">
+  <title>Meter Running · A space taxi game</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Meter Running · A space taxi game">
+  <meta property="og:description" content="Fly a space taxi across three star systems. Meet the locals and get them where they need to go. Watch the trailer and play free on Windows.">
+  <meta property="og:url" content="https://jacobds.github.io/MeterRunning-Site/">
+  <meta property="og:image" content="https://jacobds.github.io/MeterRunning-Site/assets/meter-running-splash.png">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Kit flies her cab over Meridian’s rainy waterfront.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="assets/preview.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Meter Running home">
+        <img src="assets/wordmark.svg" width="1080" height="476" alt="">
+      </a>
+      <nav aria-label="Main">
+        <a href="#trailer">Trailer</a>
+        <a href="#routes">Routes</a>
+        <a class="nav-download" href="#download">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <figure class="hero-art">
+        <img src="assets/orbital-approach.jpg" width="1672" height="941" alt="An amber taxi flies past a glowing station above a planet." fetchpriority="high">
+        <figcaption>Orbital approach <span aria-hidden="true">/</span> Concept art</figcaption>
+      </figure>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="beacon" aria-hidden="true"></span>An interstellar taxi game</p>
+          <h1 id="hero-title">The galaxy<br>needs <em>a ride.</em></h1>
+          <p class="hero-description">Fly a cab from rainy city docks to the far side of a wormhole. Meet the locals, pick up a fare, and take them wherever they need to go.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#download"><span class="button-icon download-icon" aria-hidden="true"></span>Get the Windows build</a>
+            <a class="button button-secondary" href="#trailer"><span class="button-icon play-icon" aria-hidden="true"></span>Watch trailer</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section trailer" id="trailer" aria-labelledby="trailer-title">
+      <div class="trailer-copy">
+        <p class="eyebrow"><span class="beacon" aria-hidden="true"></span>Game trailer</p>
+        <h2 id="trailer-title">Take them<br> places.</h2>
+        <p>Start with Kit and a secondhand cab at Breakwater Docks. Pick up riders on foot, fly the route yourself, and earn tips for precise landings or a detour past a favorite landmark.</p>
+        <p>Spend your fares on the cab and build up to orbital runs, wormhole transfers, and charters.</p>
+      </div>
+      <video class="trailer-video" controls playsinline preload="none" width="1280" height="720" poster="assets/trailer-poster.jpg" aria-label="Meter Running game trailer">
+        <source src="Meter-Running-Trailer.mp4" type="video/mp4">
+        <track kind="captions" label="English" srclang="en" src="Meter-Running-Trailer.vtt">
+        <p><a href="Meter-Running-Trailer.mp4">Open the Meter Running trailer</a>.</p>
+      </video>
+    </section>
+
+    <section class="route-section" id="routes" aria-labelledby="routes-title">
+      <div class="shell section">
+        <div class="section-heading">
+          <h2 id="routes-title">Three systems.<br> Plenty of fares.</h2>
+          <p>Choose your next job from the stand, plot the route on your flight chart, and decide how to make the approach.</p>
+        </div>
+        <div class="route-grid">
+          <article class="route">
+            <img src="assets/meridian.jpg" width="800" height="450" loading="lazy" alt="Waterfalls and ferry traffic below the cliffs of Meridian City.">
+            <div class="route-copy">
+              <h3>Meridian</h3>
+              <p>Take a local ride from Breakwater Docks to West Quay, then climb to Anchor Ring once your cab is fitted for orbit.</p>
+            </div>
+          </article>
+          <article class="route">
+            <img src="assets/verdant.jpg" width="800" height="450" loading="lazy" alt="The Treetop Exchange landing pad rises out of the Canopy Basin jungle.">
+            <div class="route-copy">
+              <h3>Verdant</h3>
+              <p>Fly between Greenbelt Ring’s orbital orchards and the landing pads tucked into Canopy Basin’s giant trees.</p>
+            </div>
+          </article>
+          <article class="route">
+            <img src="assets/far-lantern.jpg" width="800" height="450" loading="lazy" alt="Lantern Bazaar’s lights and suspended walkways fill the Riftmarket cavern.">
+            <div class="route-copy">
+              <h3>Far Lantern</h3>
+              <p>Follow the lights into Riftmarket’s cavern, taxi an inspector across Frostline, or pick up a tether crew above Stormwake.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section download-section" id="download" aria-labelledby="download-title">
+      <div>
+        <p class="eyebrow"><span class="beacon" aria-hidden="true"></span>Windows x64</p>
+        <h2 id="download-title">Start your shift.</h2>
+        <p>Extract the full ZIP into a fresh folder and open <strong>Meter Running.exe</strong>.</p>
+        <p>A current Vulkan driver is recommended. The executable is unsigned.</p>
+        <div class="release-info">
+          <a href="https://github.com/jacobds/MeterRunning-Site/releases/tag/windows-preview-2">Release notes</a>
+          <details>
+            <summary>Verify the ZIP with SHA-256</summary>
+            <p>Open PowerShell in the download folder. Run this command and compare the result with the hash below.</p>
+            <code>Get-FileHash .\Meter-Running-Windows-x64-Preview-2.zip -Algorithm SHA256</code>
+            <code>E1E8E63E57669848A1E92B6B8B7107B5D0B81F18D7F004BE7BC97BA776BAE56E</code>
+          </details>
+        </div>
+      </div>
+      <div class="download-action">
+        <a id="windows-build" class="button button-primary" data-bytes="713651037" href="https://github.com/jacobds/MeterRunning-Site/releases/download/windows-preview-2/Meter-Running-Windows-x64-Preview-2.zip"><span class="button-icon download-icon" aria-hidden="true"></span>Download for Windows</a>
+        <p>64-bit Windows · 681 MiB ZIP</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <img src="assets/icon.svg" width="32" height="32" alt="">
+        <span>Meter Running</span>
+      </div>
+      <p>Free for Windows</p>
+    </div>
+    <div class="shell credits">
+      <details>
+        <summary>Credits</summary>
+        <p>All game programming was done with OpenAI Codex. OpenAI also helped create character studies and flight scenery. The 3D workflow used <a href="https://www.blender.org/">Blender</a> and <a href="https://github.com/microsoft/TRELLIS.2">Microsoft TRELLIS.2</a>.</p>
+        <p>The game uses <a href="https://huggingface.co/hexgrad/Kokoro-82M">hexgrad’s Kokoro v1.0</a> via <a href="https://github.com/thewh1teagle/kokoro-onnx">kokoro-onnx</a> for character voices and Python for synthesized effects. The trailer features AI-generated narration and music.</p>
+        <p>Character movement uses the <a href="https://quaternius.com/">Quaternius</a> Universal Animation Library 1 (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). Built with <a href="https://godotengine.org/license/">Godot Engine 4.8</a>. See <strong>Credits.txt</strong> and the <strong>Notices</strong> folder in the ZIP.</p>
+      </details>
+    </div>
+  </footer>
+</body>
+</html>
